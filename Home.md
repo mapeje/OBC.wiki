@@ -4,11 +4,13 @@
 ### Hardware:
 
 Raspberry Pi 4 Model B/2GB (https://www.electrokit.com/produkt/raspberry-pi-4-model-b-2gb/) 
+
 Raspberry Pi4 enclosure (https://www.electrokit.com/produkt/raspberry-pi-4-case-rw/)
 
 ### Adapters:
 
 USB to NMEA0813: FT232RL (https://www.kjell.com/se/produkter/el-verktyg/arduino/moduler/luxorparts-usb-till-seriell-adapter-for-arduino-p88064)
+
 USB to MEA08123 cable:  (https://www.electrokit.com/produkt/usb-rs232-omvandlare-for-pc/) 
 
 ### GPS:
