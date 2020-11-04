@@ -33,4 +33,4 @@ ARCELI MPU9250 BMP280 GY-91 10DOF ( https://www.amazon.se/ARCELI-acceleration-gy
 
 ### Sensor hub:
 
-LOLIN D32 ESP32 board
+LOLIN D32 ESP32 board (https://www.m.nu/esp8266/d32)
