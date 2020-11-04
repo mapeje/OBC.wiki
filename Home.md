@@ -24,7 +24,10 @@ Antenna: To be defined. [RTL-SDR] - [SMA-to-F adapter followed by F-adapter to T
 ### Sensors:
 
 DHT11 (https://www.kjell.com/se/produkter/el-verktyg/arduino/moduler/temperatur-och-luftfuktighetssensor-for-arduino-p87086)
+
 DS18B20 (https://www.kjell.com/se/produkter/el-verktyg/arduino/moduler/temperatursensor-med-kabel-for-arduino-p87081)
+
+ARCELI MPU9250 BMP280 GY-91 10DOF ( https://www.amazon.se/ARCELI-acceleration-gyroskop-kompassnio-axelsensor/dp/B07DN173BM/ref=sr_1_1?dchild=1&keywords=arceli+MPU9250&qid=1604497185&sr=8-1)
 
 ### Sensor hub:
 
